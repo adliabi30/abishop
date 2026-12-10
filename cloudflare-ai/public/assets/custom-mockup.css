@@ -1,0 +1,53 @@
+
+/* ABISHOP Custom Mockup Studio */
+.cm-section{margin:88px auto;padding:42px;border:1px solid rgba(216,177,92,.4);border-radius:22px;background:radial-gradient(ellipse at 85% 0,rgba(25,92,166,.19),transparent 36%),linear-gradient(145deg,#0e1724,#090e16 72%);box-shadow:0 28px 75px rgba(0,0,0,.22)}
+.cm-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:28px}
+.cm-heading .mono,.cm-label{color:#dfbd68}
+.cm-heading h2{font-size:clamp(32px,4vw,48px);letter-spacing:-2px;line-height:1;margin:10px 0}
+.cm-heading p{max-width:490px;color:#aeb8c7;line-height:1.7;font-size:13px;margin:0}
+.cm-workspace{display:grid;grid-template-columns:minmax(280px,.78fr) minmax(0,1.22fr);gap:18px}
+.cm-panel{background:rgba(5,9,15,.72);border:1px solid #29384b;border-radius:17px;padding:22px}
+.cm-upload{min-height:235px;border:1px dashed rgba(220,181,88,.62);border-radius:14px;display:grid;place-items:center;text-align:center;padding:22px;cursor:pointer;background:linear-gradient(145deg,rgba(18,44,73,.6),rgba(8,13,21,.55));transition:.2s}
+.cm-upload:hover,.cm-upload.is-over{border-color:#f0cf7d;background:rgba(23,57,91,.55)}
+.cm-upload-icon{width:50px;height:50px;display:grid;place-items:center;margin:0 auto 14px;border-radius:15px;background:#122b46;color:#edc766;font-size:25px}
+.cm-upload strong{display:block;color:#f6f2e8;font-size:14px}
+.cm-upload small{display:block;color:#9aa8b9;line-height:1.65;margin-top:7px}
+.cm-upload input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.cm-file-row{display:flex;align-items:center;gap:12px;margin-top:12px;color:#bbc7d5;font-size:11px;min-height:28px}
+.cm-file-row img{width:36px;height:36px;object-fit:cover;border-radius:7px;background:#172538}
+.cm-file-row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cm-control-group{margin-top:21px}
+.cm-label{display:block;font:700 10px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;margin-bottom:11px}
+.cm-garments{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cm-garment{background:#0c131e;border:1px solid #29384b;color:#d9e0e8;padding:11px 8px;border-radius:10px;font-size:11px;transition:.18s}
+.cm-garment:hover{border-color:#9a7e43}
+.cm-garment[aria-pressed="true"]{border-color:#d8b15c;background:linear-gradient(145deg,#172b42,#101721);color:#f4d68f;box-shadow:inset 0 0 0 1px rgba(216,177,92,.12)}
+.cm-garment i{display:block;font-style:normal;font-size:18px;margin-bottom:5px}
+.cm-swatches,.cm-choice-row{display:flex;gap:8px;flex-wrap:wrap}
+.cm-swatch{width:31px;height:31px;border-radius:50%;border:2px solid rgba(255,255,255,.16);box-shadow:0 2px 8px #0008;position:relative}
+.cm-swatch[aria-pressed="true"]{outline:2px solid #e7c468;outline-offset:3px}
+.cm-choice{border:1px solid #354357;background:#101721;color:#c5cfda;border-radius:8px;padding:9px 12px;font-size:10px}
+.cm-choice[aria-pressed="true"]{border-color:#d8b15c;color:#f0d58f;background:#19283a}
+.cm-options{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.cm-generate{width:100%;margin-top:23px;border:0;border-radius:11px;padding:15px 18px;color:#17130b;background:linear-gradient(110deg,#f0d287,#c89a3e);font-weight:800;font-size:12px;letter-spacing:.04em;box-shadow:0 9px 25px rgba(200,154,62,.2)}
+.cm-generate:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.cm-status{min-height:20px;margin:10px 0 0;color:#d8b15c;font-size:11px}
+.cm-results-panel{min-height:100%;display:flex;flex-direction:column}
+.cm-results-head{display:flex;justify-content:space-between;align-items:start;gap:14px}
+.cm-results-head h3{font-size:18px;margin:0 0 5px;color:#f5f1e7}
+.cm-results-head p{font-size:11px;color:#96a4b5;margin:0;line-height:1.6}
+.cm-empty{flex:1;min-height:430px;border:1px solid #202d3c;border-radius:13px;margin-top:17px;display:grid;place-items:center;text-align:center;padding:25px;background:radial-gradient(ellipse at 50% 48%,rgba(23,67,112,.28),transparent 55%)}
+.cm-empty b{display:block;color:#d8b15c;font-size:36px;margin-bottom:12px}
+.cm-empty span{display:block;max-width:280px;color:#9eacbb;font-size:12px;line-height:1.7}
+.cm-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:17px}
+.cm-result{overflow:hidden;border:1px solid #29384b;border-radius:13px;background:#0a1018}
+.cm-result canvas{display:block;width:100%;height:auto;background:#09111d}
+.cm-result-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px}
+.cm-result-foot strong{font-size:11px;color:#f2eee5}
+.cm-download{border:1px solid rgba(216,177,92,.55);border-radius:7px;background:#141d29;color:#ebcd7d;padding:8px 10px;font-size:9px;font-weight:700;white-space:nowrap}
+.cm-download:hover{background:#d8b15c;color:#17130b}
+.cm-disclaimer{font-size:10px;color:#8291a3;line-height:1.65;margin:14px 0 0}
+@media(max-width:900px){.cm-section{padding:30px}.cm-workspace{grid-template-columns:1fr}.cm-results{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-empty{min-height:180px}}
+@media(max-width:560px){.cm-section{width:calc(100% - 28px);padding:21px;margin:60px auto;border-radius:16px}.cm-heading{display:block}.cm-heading h2{font-size:34px}.cm-heading p{margin-top:12px}.cm-panel{padding:15px}.cm-garments{grid-template-columns:repeat(2,1fr)}.cm-options{grid-template-columns:1fr;gap:4px}.cm-results{grid-template-columns:1fr}.cm-results-head{display:block}.cm-empty{min-height:155px}}
+
+.cm-result .cm-ai-image{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#09111d}.cm-loading-visual{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;color:#bcc8d6;font-size:12px;background:radial-gradient(circle,#183a5c 0,#0c1521 60%,#081019 100%)}.cm-spinner{width:36px;height:36px;border:3px solid #ffffff22;border-top-color:#e1bd67;border-radius:50%;animation:cm-spin .8s linear infinite}@keyframes cm-spin{to{transform:rotate(360deg)}}.cm-generation-error{padding:24px;text-align:center;color:#efb0a9}.cm-generation-error b{font-size:13px}.cm-generation-error small{max-width:250px;color:#adbac8;line-height:1.6}.cm-generate:disabled{opacity:.65;cursor:wait;transform:none}
